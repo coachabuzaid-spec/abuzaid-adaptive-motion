@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-adaptive-motion",
-  "version": "0.1.0-alpha.3",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Pure logical swipe classification and motion preference policy",
