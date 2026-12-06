@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-adaptive-motion",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": true,
   "type": "module",
   "description": "Pure logical swipe classification and motion preference policy",
@@ -19,5 +19,9 @@
   "homepage": "https://github.com/coachabuzaid-spec/abuzaid-adaptive-motion#readme",
   "bugs": {
     "url": "https://github.com/coachabuzaid-spec/abuzaid-adaptive-motion/issues"
-  }
+  },
+  "files": [
+    "src",
+    "NOTICE"
+  ]
 }
