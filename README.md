@@ -26,3 +26,5 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 
 ## Alpha.3 changes
 Rejects non-finite swipe velocity and adds RTL, ambiguity and exact-threshold coverage.
+
+## 1.1.0-beta.1: classifyTrace validates bounded chronological pointer samples and suppresses cancelled or inefficient/reversing gestures. No DOM listener, pointer capture or scroll prevention is included; host integration must decide those policies.

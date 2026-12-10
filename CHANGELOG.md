@@ -8,3 +8,5 @@ Rejects non-finite swipe velocity and adds RTL, ambiguity and exact-threshold co
 
 ## 0.1.0-alpha.2
 Initial public preview.
+
+## 1.1.0-beta.1 - Additive API and regression coverage; stable unchanged.
